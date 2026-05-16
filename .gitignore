@@ -1,0 +1,6 @@
+yogidharma-pipeline/ 
+.ipynb_checkpoints/ 
+__pycache__/ 
+mnt/ 
+files/ 
+pnotebook.ipynb 
